@@ -1,0 +1,5 @@
+{
+  "name": "Générateur de Syllabus IUT Premiere partie",
+  "description": "Génère des syllabus structurés pour les étudiants d'IUT à partir de documents de cours et de paramètres pédagogiques.",
+  "requestFramePermissions": []
+}
